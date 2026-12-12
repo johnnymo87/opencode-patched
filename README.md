@@ -1,5 +1,7 @@
 # opencode-patched
 
+> **Archived (2026-12-12):** The OpenCode backup stack has been retired in favor of an isolated Goose recovery binary plus standalone break-glass CLIs (`goose-breakglass` / `agy-breakglass` / `claude-breakglass`). See [`docs/research/2026-11-30-goose-backup-options.md`](https://github.com/johnnymo87/workstation/blob/main/docs/research/2026-11-30-goose-backup-options.md) in the `workstation` repo for the rationale and retirement record (`workstation-i0hi`).
+
 **OpenCode with [Gemini empty parts fix](https://github.com/anomalyco/opencode/pull/28669) + [tool use/result fix](https://github.com/anomalyco/opencode/pull/16751) + [cache thinking-skip](https://github.com/anomalyco/opencode/issues/17883) + retry cap (local) + [vim keybindings](https://github.com/anomalyco/opencode/pull/12679)**
 
 This repository layers a small set of local patches onto upstream OpenCode and builds a single binary automatically for 4 platforms.
